@@ -41,7 +41,7 @@ services:
       - broker
       - gotenberg
       - tika
-    ports:
+    expose:
       - "8000"
     volumes:
       - /mnt/app-data/paperless/data:/usr/src/paperless/data
